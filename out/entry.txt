@@ -1,0 +1,1 @@
+Dedupe is just a bouncer for your CSV: the first row in gets the velvet rope, identical twins after it get turned away, and the header stays up front pretending it runs the place.
